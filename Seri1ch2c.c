@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main ()
 {
-    int A,B,somme,difference,quotient_entier;
+    int A,B,somme,difference,quotient_entier,reste;
     float quotient_reel;
     printf("veuillez saisir un entier \n");
     scanf("%d", &A);
@@ -15,6 +15,8 @@ int main ()
     printf("%d/%d=%d \n",A,B,quotient_entier);
     quotient_reel= (float) A/B;
     printf("%d/%d=%.2f \n",A,B,quotient_reel);
+    reste=A%B;
+    printf("%d%%%d=%d \n",A,B,reste);
 
 
     return 0;
